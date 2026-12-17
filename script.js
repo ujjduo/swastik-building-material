@@ -14,7 +14,7 @@
       navGallery: "Shop Photos",
       navVisit: "Visit & Map",
       btnWhatsapp: "WhatsApp Us",
-      btnCallNow: "Call 91707 59507",
+      btnCallNow: "Call 94153 53504",
       heroBadgeDealer: "Authorised Tata Tiscon & Cement Dealer",
       heroRating: "4.0 ★ (32 Google Reviews)",
       heroTitle: "Strong Foundations Start at Swastik Building Material",
