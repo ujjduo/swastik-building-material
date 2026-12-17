@@ -129,7 +129,7 @@
       navGallery: "दुकान की तस्वीरें",
       navVisit: "पता व मैप",
       btnWhatsapp: "व्हाट्सऐप करें",
-      btnCallNow: "कॉल करें 91707 59507",
+      btnCallNow: "कॉल करें 94153 53504",
       heroBadgeDealer: "अधिकृत टाटा टिस्कॉन एवं सीमेंट विक्रेता",
       heroRating: "4.0 ★ (32 गूगल रिव्यू)",
       heroTitle: "मज़बूत निर्माण की शुरुआत — स्वास्तिक बिल्डिंग मैटेरियल",
@@ -881,7 +881,7 @@
       "Swastik Building Material (स्वास्तिक बिल्डिंग मैटेरियल)",
       "Cement • Tata Tiscon 550 SD Saria • Superlinks • Gitti • Balu",
       "Address: Nuwavan Chauraha, Tikri Rd, Dafi, Varanasi, UP 221011",
-      "Phone & WhatsApp: +91 91707 59507",
+      "Phone & WhatsApp: +91 9415353504",
       "Google Maps: https://maps.app.goo.gl/CHbz4ug7n6tT5KRq9",
     ].join("\n");
 
@@ -892,7 +892,7 @@
         copyFeedback.textContent = "";
       }, 3000);
     } catch {
-      copyFeedback.textContent = "+91 91707 59507";
+      copyFeedback.textContent = "+91 9415353504";
     }
   });
 
